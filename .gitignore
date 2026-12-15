@@ -1,0 +1,6 @@
+.env
+chroma_db/
+campus.db
+__pycache__/
+venv/
+.venv/
